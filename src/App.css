@@ -1,38 +1,111 @@
-.App {
+/* General Page Styling */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  /* Matches the gray background */
+  font-family: 'Times New Roman', serif;
+  /* Matches the serif font in image */
+  color: #000;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Styling */
+.header {
   text-align: center;
+  margin-bottom: 40px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.total-count {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.add-btn {
+  background: transparent;
+  border: 1px solid #333;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Candidate List Styling */
+.candidate-card {
+  margin-bottom: 30px;
+}
+
+.candidate-card h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.candidate-meta {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.voter-item {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.delete-btn {
+  margin-left: 10px;
+  background: transparent;
+  border: 1px solid #333;
+  padding: 2px 5px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+/* Modal Popup Styling */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  /* Slight dimming */
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
 }
 
-.App-link {
-  color: #61dafb;
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 4px;
+  width: 500px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.vote-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.input-group input,
+.input-group select {
+  padding: 2px;
 }
